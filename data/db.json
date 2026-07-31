@@ -1,0 +1,93 @@
+{
+  "visits": 12,
+  "wishes": [
+    {
+      "id": "6951efe0-58dc-4212-8e3d-24ef8ced88ce",
+      "author": "Tester",
+      "message": "Lovely website!",
+      "createdAt": "2026-07-31T15:34:48.328Z"
+    },
+    {
+      "id": "7539658c-d9b9-4887-9668-8ff69434e6a2",
+      "author": "Tester",
+      "message": "Lovely website!",
+      "createdAt": "2026-07-31T15:34:16.350Z"
+    },
+    {
+      "id": "seed-1",
+      "author": "Rohan",
+      "message": "Six years in and I still get butterflies. Happy anniversary, my love.",
+      "createdAt": "2026-07-31T10:00:00.000Z"
+    },
+    {
+      "id": "seed-2",
+      "author": "Rohan",
+      "message": "Thank you for every ordinary day that felt extraordinary because of you.",
+      "createdAt": "2026-07-31T11:00:00.000Z"
+    },
+    {
+      "id": "seed-3",
+      "author": "Us",
+      "message": "Here's to forever — one anniversary at a time.",
+      "createdAt": "2026-07-31T12:00:00.000Z"
+    }
+  ],
+  "scores": [
+    {
+      "id": "a20090b3-1a72-423d-ae31-415bb7c112d9",
+      "game": "Love Quiz",
+      "score": 400,
+      "player": "Us",
+      "createdAt": "2026-07-31T15:18:16.406Z"
+    }
+  ],
+  "promises": [
+    {
+      "id": "p1",
+      "text": "Travel somewhere we have only dreamed about",
+      "done": false
+    },
+    {
+      "id": "p2",
+      "text": "Cook a feast for no reason but love",
+      "done": false
+    },
+    {
+      "id": "p3",
+      "text": "Dance in the kitchen to our song",
+      "done": false
+    },
+    {
+      "id": "p4",
+      "text": "Build a home filled with soft mornings",
+      "done": false
+    },
+    {
+      "id": "p5",
+      "text": "Celebrate every small victory together",
+      "done": false
+    },
+    {
+      "id": "p6",
+      "text": "Watch the sunrise holding hands",
+      "done": false
+    },
+    {
+      "id": "p7",
+      "text": "Write letters for our future selves",
+      "done": false
+    },
+    {
+      "id": "p8",
+      "text": "Grow old — still choosing each other",
+      "done": false
+    }
+  ],
+  "reactions": {
+    "❤️": 3,
+    "💕": 4,
+    "😘": 3,
+    "🥰": 5,
+    "✨": 3
+  }
+}

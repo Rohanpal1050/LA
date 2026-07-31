@@ -1,0 +1,172 @@
+{
+  "couple": {
+    "startDate": "2020-08-01",
+    "names": { "you": "Rohan", "love": "My Love" }
+  },
+  "timeline": [
+    {
+      "date": "1 August 2020",
+      "title": "We proposed to each other",
+      "description": "The day two hearts spoke the same truth — and forever began.",
+      "icon": "💍"
+    },
+    {
+      "date": "Late 2020",
+      "title": "First adventures",
+      "description": "Long walks, silly selfies, and learning what makes each other laugh.",
+      "icon": "🌸"
+    },
+    {
+      "date": "2021",
+      "title": "Becoming best friends",
+      "description": "Not just lovers — partners in every sense. Inside jokes galore.",
+      "icon": "🤝"
+    },
+    {
+      "date": "2022",
+      "title": "Growing through seasons",
+      "description": "Distance, deadlines, and every ordinary Tuesday — we held on.",
+      "icon": "🌿"
+    },
+    {
+      "date": "2023",
+      "title": "Deeper trust",
+      "description": "More laughter, more honesty, more reasons to choose each other again.",
+      "icon": "💫"
+    },
+    {
+      "date": "2024",
+      "title": "Building our rhythm",
+      "description": "Little rituals, shared dreams, and a love that feels like home.",
+      "icon": "🏡"
+    },
+    {
+      "date": "2025",
+      "title": "Still falling",
+      "description": "Five years in, and somehow you still feel brand new.",
+      "icon": "🎁"
+    },
+    {
+      "date": "1 August 2026",
+      "title": "Six years of forever",
+      "description": "Another anniversary — another promise kept. Happy anniversary, my love.",
+      "icon": "🎉"
+    }
+  ],
+  "memories": [
+    { "title": "First yes", "caption": "The moment we chose each other", "gradient": 0 },
+    { "title": "Your smile", "caption": "Still my favorite view", "gradient": 1 },
+    { "title": "Quiet evenings", "caption": "Where time softens for us", "gradient": 2 },
+    { "title": "Shared dreams", "caption": "Maps we draw together", "gradient": 3 },
+    { "title": "Little rituals", "caption": "Coffee, texts, and coming home", "gradient": 4 },
+    { "title": "Adventures", "caption": "Every trip with you is magic", "gradient": 5 },
+    { "title": "Late nights", "caption": "Talking until the stars fade", "gradient": 0 },
+    { "title": "Today & always", "caption": "Six years — and counting", "gradient": 1 }
+  ],
+  "reasons": [
+    { "title": "Your beautiful smile", "description": "It lights every room — and softens every hard day." },
+    { "title": "Late-night conversations", "description": "Talking until the world goes quiet, just us." },
+    { "title": "Your laugh", "description": "The most beautiful sound I know." },
+    { "title": "Your kindness", "description": "How gently you care for everyone around you." },
+    { "title": "Your patience", "description": "You make space for me to grow, fail, and try again." },
+    { "title": "Being home", "description": "Wherever you are — that is where I belong." },
+    { "title": "Your strength", "description": "You carry storms with grace I admire endlessly." },
+    { "title": "Your silly side", "description": "The way you make me laugh until my cheeks hurt." },
+    { "title": "Your dreams", "description": "Watching you chase them inspires me every day." },
+    { "title": "Your hugs", "description": "The one place where everything makes sense." },
+    { "title": "Your honesty", "description": "You tell me the truth with love — and that is rare." },
+    { "title": "Forever us", "description": "Six years in, and I would choose you again in every lifetime." }
+  ],
+  "playlist": [
+    { "title": "Perfect", "artist": "Ed Sheeran", "note": "Because you are" },
+    { "title": "All of Me", "artist": "John Legend", "note": "Every piece of my heart" },
+    { "title": "A Thousand Years", "artist": "Christina Perri", "note": "Timeless, like us" },
+    { "title": "Can't Help Falling in Love", "artist": "Elvis Presley", "note": "Wise men say..." },
+    { "title": "Thinking Out Loud", "artist": "Ed Sheeran", "note": "When legs don't work like they used to" },
+    { "title": "Make You Feel My Love", "artist": "Adele", "note": "Storms and stars — I'd still choose you" }
+  ],
+  "quotes": [
+    "In all the world, there is no heart for me like yours.",
+    "I have loved you for a thousand years, and I'll love you for a thousand more.",
+    "You are my today and all of my tomorrows.",
+    "Every love story is beautiful, but ours is my favorite.",
+    "Six years of us — and the best is yet to come.",
+    "You are my favorite notification, my favorite person, my favorite everything.",
+    "Forever is not long enough with you.",
+    "I choose you. Again and again and again."
+  ],
+  "marquee": [
+    "💕 Six years of forever",
+    "✨ You + Me = Magic",
+    "🌹 August 1, 2020 — the best day",
+    "💌 Built with love by Rohan",
+    "🎉 Happy Anniversary My Love",
+    "🏡 Home is wherever you are",
+    "💫 Still falling for you",
+    "🥰 My heart belongs to you"
+  ],
+  "quiz": [
+    {
+      "question": "When did we propose to each other?",
+      "options": ["14 February 2019", "1 August 2020", "25 December 2021", "1 January 2020"],
+      "correct": 1
+    },
+    {
+      "question": "What do these years together mean most?",
+      "options": ["A habit", "A season", "A forever choice", "A coincidence"],
+      "correct": 2
+    },
+    {
+      "question": "Where does my heart live?",
+      "options": ["In the past", "With you", "In tomorrow only", "Somewhere else"],
+      "correct": 1
+    },
+    {
+      "question": "How many years are we celebrating?",
+      "options": ["Four", "Five", "Six", "Seven"],
+      "correct": 2
+    },
+    {
+      "question": "What is home?",
+      "options": ["A city", "A house", "You", "A memory"],
+      "correct": 2
+    }
+  ],
+  "memoryCards": [
+    { "id": 1, "emoji": "💍", "label": "Proposal" },
+    { "id": 2, "emoji": "🌹", "label": "First date" },
+    { "id": 3, "emoji": "☕", "label": "Coffee" },
+    { "id": 4, "emoji": "🎬", "label": "Movie night" },
+    { "id": 5, "emoji": "✈️", "label": "Trip" },
+    { "id": 6, "emoji": "🎂", "label": "Birthday" },
+    { "id": 7, "emoji": "💌", "label": "Love note" },
+    { "id": 8, "emoji": "🌙", "label": "Stargazing" }
+  ],
+  "letter": {
+    "date": "August 1, 2026",
+    "greeting": "My dearest love,",
+    "paragraphs": [
+      "Six years ago today, we looked at each other and chose forever. Not with grand speeches alone — but with two hearts proposing at once, as if the universe had already written our answer.",
+      "Every ordinary morning with you feels extraordinary. Your laughter softens my hardest days. Your patience holds me steady. Your love has taught me what home truly means — it is not a place, it is you.",
+      "Thank you for believing in us when life got loud. Thank you for the quiet kindnesses nobody else sees. Thank you for still choosing me, anniversary after anniversary.",
+      "I built this little world for you — games to play, wishes to write, compliments to pull, and memories to relive. Because you deserve joy in every pixel.",
+      "Here is to the years behind us, the years ahead, and every second I get to call you mine."
+    ],
+    "signature": "Rohan"
+  },
+  "openWhen": [
+    { "when": "Open when you miss me", "message": "Close your eyes — I am right there, holding you in every thought." },
+    { "when": "Open when you're sad", "message": "You are allowed to feel everything. I am not going anywhere. Come here." },
+    { "when": "Open when you're happy", "message": "Your joy is my joy. Let's celebrate — even the tiny wins deserve a dance." },
+    { "when": "Open when you can't sleep", "message": "Count our memories instead of sheep. I am the last thing on your mind and the first in the morning." },
+    { "when": "Open when you need a hug", "message": "Consider this a long, warm hug from me — the kind that says I am so glad you exist." },
+    { "when": "Open when you're proud of yourself", "message": "I always knew you could. I am cheering louder than anyone in the room." }
+  ],
+  "fortunes": [
+    "Tonight, expect unexpected cuddles.",
+    "Your smile will make someone's whole week.",
+    "Forever looks good on you two.",
+    "Someone is thinking of you right this second.",
+    "The best chapter of your love story is being written now."
+  ]
+}

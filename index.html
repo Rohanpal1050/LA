@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Happy Love Anniversary — celebrating us since 1 August 2020" />
+  <title>Happy Anniversary, My Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__glow ambient__glow--one"></div>
+    <div class="ambient__glow ambient__glow--two"></div>
+    <canvas id="petals" class="petals"></canvas>
+  </div>
+  <div id="confetti" class="confetti-layer" aria-hidden="true"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <!-- Opening gate -->
+  <div class="gate" id="gate">
+    <div class="gate__inner">
+      <p class="gate__eyebrow">01 · 08 · 2020</p>
+      <h1 class="gate__title">A letter for you</h1>
+      <p class="gate__text">Six years of choosing each other — open this when your heart is ready.</p>
+      <button type="button" class="gate__btn" id="openGate" aria-label="Open anniversary letter">
+        <span class="gate__btn-heart" aria-hidden="true"></span>
+        <span>Open with love</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="site" id="site" hidden>
+    <header class="nav">
+      <a class="nav__brand" href="#top">Us · 2020</a>
+      <button type="button" class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#together">Time</a>
+        <a href="#story">Story</a>
+        <a href="#play">Play</a>
+        <a href="#capsules">Capsules</a>
+        <a href="#scratch">Scratch</a>
+        <a href="#fortune">Fortune</a>
+        <a href="#letter">Letter</a>
+        <a href="#wishes">Wishes</a>
+        <a href="#dreams">Dreams</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__media" aria-hidden="true">
+        <div class="hero__wash"></div>
+        <div class="hero__ring"></div>
+        <div class="hero__ring hero__ring--delay"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__brand">Forever since August 1, 2020</p>
+        <h1 class="hero__title">
+          <span class="hero__title-line">Happy</span>
+          <span class="hero__title-script">Anniversary</span>
+          <span class="hero__title-line">My Love</span>
+        </h1>
+        <p class="hero__lead">The day we proposed to each other — and every day since has been ours.</p>
+        <div class="hero__actions">
+          <a class="hero__cta" href="#together">See our time together</a>
+          <button type="button" class="hero__cta hero__cta--ghost" id="heroSurprise">Surprise me</button>
+        </div>
+        <blockquote class="hero__quote" id="heroQuote"></blockquote>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- Live stats -->
+    <section class="stats" id="stats">
+      <div class="wrap">
+        <div class="stats__grid" id="statsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Reactions -->
+    <section class="reactions-bar">
+      <div class="wrap reactions-bar__inner">
+        <p class="reactions-bar__label">Send love</p>
+        <div class="reactions-bar__btns" id="reactionBtns">
+          <button type="button" data-emoji="❤️" aria-label="Heart">❤️</button>
+          <button type="button" data-emoji="💕" aria-label="Two hearts">💕</button>
+          <button type="button" data-emoji="😘" aria-label="Kiss">😘</button>
+          <button type="button" data-emoji="🥰" aria-label="Smiling hearts">🥰</button>
+          <button type="button" data-emoji="✨" aria-label="Sparkles">✨</button>
+        </div>
+        <p class="reactions-bar__count" id="reactionTotal">0 hearts sent</p>
+      </div>
+    </section>
+
+    <!-- Time together -->
+    <section class="together" id="together">
+      <div class="wrap">
+        <p class="eyebrow">Counting every heartbeat</p>
+        <h2 class="section-title">Time we have been us</h2>
+        <p class="section-lead">From the moment we said yes to each other.</p>
+        <div class="clock" id="timeTogether" role="timer" aria-live="polite">
+          <div class="clock__cell"><span class="clock__num" id="years">0</span><span class="clock__label">Years</span></div>
+          <div class="clock__cell"><span class="clock__num" id="months">0</span><span class="clock__label">Months</span></div>
+          <div class="clock__cell"><span class="clock__num" id="days">0</span><span class="clock__label">Days</span></div>
+          <div class="clock__cell"><span class="clock__num" id="hours">0</span><span class="clock__label">Hours</span></div>
+          <div class="clock__cell"><span class="clock__num" id="minutes">0</span><span class="clock__label">Minutes</span></div>
+          <div class="clock__cell"><span class="clock__num" id="seconds">0</span><span class="clock__label">Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="story" id="story">
+      <div class="wrap">
+        <p class="eyebrow">Chapters of us</p>
+        <h2 class="section-title">Our love story</h2>
+        <p class="section-lead">Milestones etched in forever — written for the hearts that chose each other.</p>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <p class="eyebrow">Held close</p>
+        <h2 class="section-title">Beautiful memories</h2>
+        <p class="section-lead">Moments that still make my heart smile.</p>
+        <div class="gallery__grid" id="photoGallery"></div>
+      </div>
+    </section>
+
+    <!-- Playlist -->
+    <section class="playlist" id="playlist">
+      <div class="wrap">
+        <p class="eyebrow">Our soundtrack</p>
+        <h2 class="section-title">Songs that feel like us</h2>
+        <p class="section-lead">Press play on a memory — each one is a little love letter.</p>
+        <div class="playlist__grid" id="playlistGrid"></div>
+      </div>
+    </section>
+
+    <!-- Playground -->
+    <section class="play" id="play">
+      <div class="wrap">
+        <p class="eyebrow">Pure joy</p>
+        <h2 class="section-title">Love playground</h2>
+        <p class="section-lead">Games, spins, and silly sweetness — because love should be fun.</p>
+        <div class="tabs" role="tablist">
+          <button type="button" class="tabs__btn is-active" data-tab="quiz" role="tab">Quiz</button>
+          <button type="button" class="tabs__btn" data-tab="memory" role="tab">Memory match</button>
+          <button type="button" class="tabs__btn" data-tab="wheel" role="tab">Spin &amp; win</button>
+          <button type="button" class="tabs__btn" data-tab="calc" role="tab">Love meter</button>
+          <button type="button" class="tabs__btn" data-tab="date" role="tab">Date roulette</button>
+        </div>
+        <div class="tab-panels">
+          <div class="tab-panel is-active" id="tab-quiz" role="tabpanel">
+            <div class="notes__panel" id="notesPanel">
+              <p class="notes__progress" id="notesProgress"></p>
+              <h3 class="notes__question" id="notesQuestion"></h3>
+              <div class="notes__options" id="notesOptions"></div>
+            </div>
+            <div class="notes__result" id="notesResult" hidden>
+              <h3 id="notesResultTitle"></h3>
+              <p id="notesResultText"></p>
+              <button type="button" class="btn" id="notesReset">Play again</button>
+            </div>
+          </div>
+          <div class="tab-panel" id="tab-memory" role="tabpanel" hidden>
+            <p class="panel-hint">Match the pairs — fewer moves, bigger bragging rights.</p>
+            <p class="panel-score">Moves: <span id="memoryMoves">0</span> · Best: <span id="memoryBest">—</span></p>
+            <div class="memory-board" id="memoryBoard"></div>
+            <button type="button" class="btn btn--outline" id="memoryReset">New game</button>
+          </div>
+          <div class="tab-panel" id="tab-wheel" role="tabpanel" hidden>
+            <div class="wheel-wrap">
+              <div class="wheel" id="wheel">
+                <div class="wheel__pointer" aria-hidden="true"></div>
+                <div class="wheel__disc" id="wheelDisc"></div>
+              </div>
+              <button type="button" class="btn btn--gold" id="spinBtn">Spin for love</button>
+              <p class="wheel__result" id="wheelResult">Tap spin — your prize awaits!</p>
+            </div>
+          </div>
+          <div class="tab-panel" id="tab-calc" role="tabpanel" hidden>
+            <div class="calc">
+              <label class="calc__label" for="calcName1">Your name</label>
+              <input class="calc__input" id="calcName1" type="text" placeholder="Rohan" maxlength="20" />
+              <label class="calc__label" for="calcName2">Their name</label>
+              <input class="calc__input" id="calcName2" type="text" placeholder="My Love" maxlength="20" />
+              <button type="button" class="btn" id="calcBtn">Calculate our love</button>
+              <div class="calc__meter" id="calcMeter" hidden>
+                <div class="calc__fill" id="calcFill"></div>
+                <span class="calc__pct" id="calcPct">0%</span>
+              </div>
+              <p class="calc__msg" id="calcMsg"></p>
+            </div>
+          </div>
+          <div class="tab-panel" id="tab-date" role="tabpanel" hidden>
+            <div class="date-roulette">
+              <div class="date-roulette__display" id="dateDisplay">Ready for a romantic adventure?</div>
+              <button type="button" class="btn btn--gold" id="dateSpin">Pick our next date</button>
+            </div>
+          </div>
+        </div>
+        <div class="leaderboard">
+          <h3 class="leaderboard__title">Recent high scores</h3>
+          <ul class="leaderboard__list" id="leaderboard"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love marquee -->
+    <section class="marquee-section" aria-label="Love quotes">
+      <div class="marquee" id="marqueeTrack"></div>
+    </section>
+
+    <!-- Time capsules -->
+    <section class="capsules" id="capsules">
+      <div class="wrap">
+        <p class="eyebrow">Sealed with love</p>
+        <h2 class="section-title">Love time capsules</h2>
+        <p class="section-lead">Messages I saved for you — some unlock on special days, some are yours right now.</p>
+        <div class="capsule__grid" id="capsuleGrid"></div>
+      </div>
+    </section>
+
+    <!-- Scratch card -->
+    <section class="scratch" id="scratch">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow">Try your luck</p>
+        <h2 class="section-title">Scratch &amp; win</h2>
+        <p class="section-lead">Scratch the card to reveal a romantic prize — redeemable anytime.</p>
+        <div class="scratch__card">
+          <p class="scratch__prize" id="scratchReveal">Your prize hides beneath...</p>
+          <canvas id="scratchCanvas" class="scratch__canvas" aria-label="Scratch card"></canvas>
+        </div>
+        <button type="button" class="btn btn--outline" id="scratchReset">New scratch card</button>
+      </div>
+    </section>
+
+    <!-- Fortune cookie -->
+    <section class="fortune" id="fortune">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow">A little magic</p>
+        <h2 class="section-title">Love fortune cookie</h2>
+        <p class="section-lead">Crack one open — the universe has something sweet to say.</p>
+        <div class="fortune__cookie" id="fortuneCookie" aria-hidden="true">🥠</div>
+        <p class="fortune__text" id="fortuneText">Tap below for your fortune</p>
+        <button type="button" class="btn btn--gold" id="fortuneBtn">Crack open</button>
+      </div>
+    </section>
+
+    <!-- Open when envelopes -->
+    <section class="open-when-section" id="openWhen">
+      <div class="wrap">
+        <p class="eyebrow">For every mood</p>
+        <h2 class="section-title">Open when...</h2>
+        <p class="section-lead">Little envelopes of love — open the one that matches your heart today.</p>
+        <div class="open-when__grid" id="openWhenGrid"></div>
+      </div>
+    </section>
+
+    <!-- Compliment jar -->
+    <section class="jar" id="jar">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow">Pull a smile</p>
+        <h2 class="section-title">Compliment jar</h2>
+        <p class="section-lead">Shake the jar — a sweet truth is waiting for you.</p>
+        <div class="jar__box" id="jarBox">
+          <p class="jar__text" id="jarText">Click below for a compliment made just for you.</p>
+        </div>
+        <button type="button" class="btn btn--gold" id="jarBtn">Pull a compliment</button>
+      </div>
+    </section>
+
+    <!-- Love letter -->
+    <section class="letter" id="letter">
+      <div class="wrap wrap--narrow">
+        <article class="letter__paper reveal">
+          <p class="letter__date" id="letterDate"></p>
+          <h2 class="letter__greeting" id="letterGreeting"></h2>
+          <div class="letter__body" id="letterBody"></div>
+          <p class="letter__sign">Forever yours,<br /><span id="letterSign"></span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Reasons -->
+    <section class="reasons" id="reasons">
+      <div class="wrap">
+        <p class="eyebrow">A heart full of why</p>
+        <h2 class="section-title">Things I love about you</h2>
+        <p class="section-lead">Tap each one — they bloom for you.</p>
+        <div class="reasons__grid" id="reasonsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Wishes wall -->
+    <section class="wishes" id="wishes">
+      <div class="wrap">
+        <p class="eyebrow">Leave a trace</p>
+        <h2 class="section-title">Wishes wall</h2>
+        <p class="section-lead">Write a note — it stays here forever (saved on our server).</p>
+        <form class="wish-form" id="wishForm">
+          <input class="wish-form__input" id="wishAuthor" type="text" placeholder="Your name" maxlength="40" required />
+          <textarea class="wish-form__area" id="wishMessage" placeholder="Write something beautiful..." maxlength="280" required></textarea>
+          <button type="submit" class="btn">Post to the wall</button>
+        </form>
+        <div class="wishes__wall" id="wishesWall"></div>
+      </div>
+    </section>
+
+    <!-- Dreams / promises -->
+    <section class="dreams" id="dreams">
+      <div class="wrap">
+        <p class="eyebrow">Still writing</p>
+        <h2 class="section-title">Our future dreams</h2>
+        <p class="section-lead">Check them off as we live them — synced to our backend.</p>
+        <ul class="dreams__list" id="dreamsList"></ul>
+        <p class="dreams__progress" id="dreamsProgress"></p>
+      </div>
+    </section>
+
+    <!-- Next anniversary -->
+    <section class="next" id="next">
+      <div class="wrap">
+        <p class="eyebrow" id="nextEyebrow">Until the next toast</p>
+        <h2 class="section-title" id="nextTitle">Our next anniversary</h2>
+        <div class="clock clock--compact" id="nextCountdown" role="timer" aria-live="polite">
+          <div class="clock__cell"><span class="clock__num" id="nextDays">0</span><span class="clock__label">Days</span></div>
+          <div class="clock__cell"><span class="clock__num" id="nextHours">0</span><span class="clock__label">Hours</span></div>
+          <div class="clock__cell"><span class="clock__num" id="nextMinutes">0</span><span class="clock__label">Minutes</span></div>
+          <div class="clock__cell"><span class="clock__num" id="nextSeconds">0</span><span class="clock__label">Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer__script">Always yours</p>
+      <p class="footer__copy">01 August 2020 — forever · Built with love by Rohan</p>
+      <p class="footer__server" id="serverStatus"></p>
+    </footer>
+  </div>
+
+  <!-- FAB -->
+  <div class="fab" id="fab" hidden>
+    <button type="button" class="fab__btn" id="fabConfetti" title="Confetti">🎉</button>
+    <button type="button" class="fab__btn" id="fabMusic" title="Toggle music">🎵</button>
+    <button type="button" class="fab__btn" id="fabTop" title="Back to top">↑</button>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+    <figure class="lightbox__figure">
+      <div class="lightbox__visual" id="lightboxVisual"></div>
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
